@@ -28,6 +28,13 @@
         navToggle.setAttribute("aria-expanded", "false");
       }
     });
+    document.addEventListener("keydown", function (e) {
+      if (e.code === "Escape" && navLinks.classList.contains("open")) {
+        navLinks.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.focus();
+      }
+    });
   }
 
   // Scroll reveal
@@ -88,8 +95,10 @@
       if (!btn) return;
       filters.querySelectorAll("button").forEach(function (b) {
         b.classList.remove("active");
+        b.setAttribute("aria-pressed", "false");
       });
       btn.classList.add("active");
+      btn.setAttribute("aria-pressed", "true");
       var filter = btn.getAttribute("data-filter");
       items.forEach(function (item) {
         var show = filter === "all" || item.getAttribute("data-category") === filter;
@@ -116,7 +125,8 @@
     }
     requestAnimationFrame(step);
   }
-  if ("IntersectionObserver" in window) {
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if ("IntersectionObserver" in window && !reduceMotion) {
     var cObs = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {

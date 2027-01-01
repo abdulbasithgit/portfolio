@@ -1,0 +1,5 @@
+The inline SVG icons in the HTML pages are outlines from Themify Icons
+(https://themify.me/themify-icons), converted from the icon font.
+The Themify Icons font is licensed under the SIL Open Font License 1.1:
+https://openfontlicense.org
+Brand icons are trademarks of their respective owners.
