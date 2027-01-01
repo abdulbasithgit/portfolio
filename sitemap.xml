@@ -14,4 +14,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdulbasithgit.github.io/portfolio/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulbasithgit.github.io/portfolio/"/>
   </url>
+  <url>
+    <loc>https://abdulbasithgit.github.io/portfolio/privacy.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulbasithgit.github.io/portfolio/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdulbasithgit.github.io/portfolio/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulbasithgit.github.io/portfolio/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://abdulbasithgit.github.io/portfolio/ar/privacy.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulbasithgit.github.io/portfolio/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdulbasithgit.github.io/portfolio/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulbasithgit.github.io/portfolio/privacy.html"/>
+  </url>
 </urlset>
