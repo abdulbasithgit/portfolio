@@ -142,6 +142,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: #fff; font-weight: 800; letter-spacing: 0.5px;
   box-shadow: 0 8px 20px rgba(124, 92, 255, 0.4);
 }
+.brand .brand-mark { width: 44px; height: 44px; flex: none; }
 .brand small { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 500; }
 
 .nav-links { display: flex; align-items: center; gap: 4px; }
@@ -156,8 +157,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav-links a:hover { color: #fff; }
 .nav-links a.active { color: #fff; background: var(--surface-2); }
 .nav-cta { margin-left: 8px; }
+.nav-links .nav-cta .btn-primary,
+.nav-links .nav-cta .btn-primary:hover,
+.nav-links .nav-cta .btn-primary.active { color: #fff; background: var(--grad); }
 
-.lang-btn {
+.nav-links a.lang-btn {
+  display: inline-block;
   font: inherit;
   cursor: pointer;
   color: var(--text);
@@ -169,7 +174,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-weight: 600;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
-.lang-btn:hover { background: var(--surface-2); border-color: rgba(124, 92, 255, 0.5); }
+.nav-links a.lang-btn:hover { background: var(--surface-2); border-color: rgba(124, 92, 255, 0.5); }
 
 .nav-toggle {
   display: none;
@@ -302,6 +307,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .about p { color: var(--muted); }
 .info-list li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--muted); }
 .info-list li span:first-child { color: #fff; min-width: 92px; font-weight: 600; }
+.info-list a:hover, .c-val a:hover { color: var(--accent-2); }
 .info-list li:last-child { border-bottom: none; }
 
 .service-icon {
@@ -443,8 +449,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .footer .footer-socials { display: flex; justify-content: center; gap: 12px; margin-bottom: 16px; }
 
 /* ---------- Scroll reveal ---------- */
-.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
+.js .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.js .reveal.visible { opacity: 1; transform: translateY(0); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 992px) {
@@ -487,7 +493,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal { opacity: 1; transform: none; }
+  .js .reveal { opacity: 1; transform: none; }
 }
 
 /* ---------- RTL / Arabic ---------- */
