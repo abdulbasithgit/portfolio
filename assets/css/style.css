@@ -460,7 +460,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   .hero-grid { grid-template-columns: 1fr; text-align: center; }
   .hero .lead { margin-left: auto; margin-right: auto; }
   .hero-actions, .hero-socials, .hero .status { justify-content: center; }
-  .hero-portrait { order: -1; }
+  .hero-portrait { order: -1; grid-template-columns: repeat(2, auto); justify-content: center; gap: 4px 8px; }
+  .hero-portrait img { grid-area: 1 / 1 / 2 / -1; margin: 20px 0; }
+  .hero-portrait .ring { grid-area: 1 / 1 / 2 / -1; inset: 0 -20px; }
+  .hero-portrait .chip { position: static; padding: 8px 11px; font-size: 0.78rem; gap: 6px; }
   .about-grid { grid-template-columns: minmax(0, 1fr); }
   .grid-3, .portfolio-grid, .cert-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-grid { grid-template-columns: 1fr; }
@@ -491,8 +494,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   .info-list li span:first-child { min-width: 72px; }
   .hero-portrait img { width: 240px; height: 240px; }
   .hero-portrait .ring { width: 280px; height: 280px; }
-  .hero-portrait .chip-1 { left: 0; }
-  .hero-portrait .chip-2 { right: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
